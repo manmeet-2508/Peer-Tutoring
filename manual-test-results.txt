@@ -1,0 +1,103 @@
+Manual console output 
+Search, booking, duplicate rejection, invalid ID, cancellation and rebooking verified.
+Additional manual checks completed and passed as well
+- Tutor profile update and deactivation; inactive tutor hidden from search.
+- Existing confirmed appointment remains visible; tutor reactivated.
+- Elapsed session marked Completed; repeated change to NoShow rejected.
+- Existing booking remains visible after application restart with MongoDB.
+
+
+MongoDB persistence enabled
+Peer Tutoring Appointment System — sample roles, no authentication
+
+
+1 Search slots  2 Book  3 Student history/cancel  4 Tutor history/outcome  5 Update tutor  0 Exit
+Choose: Unknown choice
+1
+
+1 Search slots  2 Book  3 Student history/cancel  4 Tutor history/outcome  5 Update tutor  0 Exit
+Choose: Subject (e.g. COMP 371): COMP 371
+T1-1796317200 | Alex Chen | 2026-12-03T10:00 - 2026-12-03T11:00 PT
+T2-1796317200 | Jordan Lee | 2026-12-03T10:00 - 2026-12-03T11:00 PT
+T1-1796403600 | Alex Chen | 2026-12-04T10:00 - 2026-12-04T11:00 PT
+T2-1796403600 | Jordan Lee | 2026-12-04T10:00 - 2026-12-04T11:00 PT
+T1-1796490000 | Alex Chen | 2026-12-05T10:00 - 2026-12-05T11:00 PT
+T2-1796490000 | Jordan Lee | 2026-12-05T10:00 - 2026-12-05T11:00 PT
+
+
+1 Search slots  2 Book  3 Student history/cancel  4 Tutor history/outcome  5 Update tutor  0 Exit
+Choose: Unknown choice
+2
+
+1 Search slots  2 Book  3 Student history/cancel  4 Tutor history/outcome  5 Update tutor  0 Exit
+Choose: Student ID (S1 or S2): S1 
+Subject: COMP 371
+T1-1796317200 | Alex Chen | 2026-12-03T10:00 - 2026-12-03T11:00 PT
+T2-1796317200 | Jordan Lee | 2026-12-03T10:00 - 2026-12-03T11:00 PT
+T1-1796403600 | Alex Chen | 2026-12-04T10:00 - 2026-12-04T11:00 PT
+T2-1796403600 | Jordan Lee | 2026-12-04T10:00 - 2026-12-04T11:00 PT
+T1-1796490000 | Alex Chen | 2026-12-05T10:00 - 2026-12-05T11:00 PT
+T2-1796490000 | Jordan Lee | 2026-12-05T10:00 - 2026-12-05T11:00 PT
+Slot ID: T1-1796317200
+Booked: b80d8742-9f9e-440b-afd5-aa95cf80bb25
+ 
+
+1 Search slots  2 Book  3 Student history/cancel  4 Tutor history/outcome  5 Update tutor  0 Exit
+Choose: Unknown choice
+2
+
+1 Search slots  2 Book  3 Student history/cancel  4 Tutor history/outcome  5 Update tutor  0 Exit
+Choose: Student ID (S1 or S2): S2
+Subject: COMP 371
+T2-1796317200 | Jordan Lee | 2026-12-03T10:00 - 2026-12-03T11:00 PT
+T1-1796403600 | Alex Chen | 2026-12-04T10:00 - 2026-12-04T11:00 PT
+T2-1796403600 | Jordan Lee | 2026-12-04T10:00 - 2026-12-04T11:00 PT
+T1-1796490000 | Alex Chen | 2026-12-05T10:00 - 2026-12-05T11:00 PT
+T2-1796490000 | Jordan Lee | 2026-12-05T10:00 - 2026-12-05T11:00 PT
+Slot ID: T1-1796317200
+Rejected: Slot is already occupied
+
+
+1 Search slots  2 Book  3 Student history/cancel  4 Tutor history/outcome  5 Update tutor  0 Exit
+Choose: Unknown choice
+3
+
+1 Search slots  2 Book  3 Student history/cancel  4 Tutor history/outcome  5 Update tutor  0 Exit
+Choose: Student ID (S1 or S2): S1
+DEMO-1796274000 | student S1 | COMP 371 | Alex Chen | 2026-12-02T21:00 PT | Booked
+b80d8742-9f9e-440b-afd5-aa95cf80bb25 | student S1 | COMP 371 | Alex Chen | 2026-12-03T10:00 PT | Booked
+Appointment ID to cancel (blank to return): T1-1796317200
+Rejected: Unknown appointment
+b80d8742-9f9e-440b-afd5-aa95cf80bb25
+
+1 Search slots  2 Book  3 Student history/cancel  4 Tutor history/outcome  5 Update tutor  0 Exit
+Choose: Unknown choice
+3
+
+1 Search slots  2 Book  3 Student history/cancel  4 Tutor history/outcome  5 Update tutor  0 Exit
+Choose: Student ID (S1 or S2): S1          
+DEMO-1796274000 | student S1 | COMP 371 | Alex Chen | 2026-12-02T21:00 PT | Booked
+b80d8742-9f9e-440b-afd5-aa95cf80bb25 | student S1 | COMP 371 | Alex Chen | 2026-12-03T10:00 PT | Booked
+Appointment ID to cancel (blank to return): b80d8742-9f9e-440b-afd5-aa95cf80bb25
+Cancelled
+
+
+1 Search slots  2 Book  3 Student history/cancel  4 Tutor history/outcome  5 Update tutor  0 Exit
+Choose: Unknown choice
+2
+
+1 Search slots  2 Book  3 Student history/cancel  4 Tutor history/outcome  5 Update tutor  0 Exit
+Choose: Student ID (S1 or S2): S2
+Subject: COMP 371
+T1-1796317200 | Alex Chen | 2026-12-03T10:00 - 2026-12-03T11:00 PT
+T2-1796317200 | Jordan Lee | 2026-12-03T10:00 - 2026-12-03T11:00 PT
+T1-1796403600 | Alex Chen | 2026-12-04T10:00 - 2026-12-04T11:00 PT
+T2-1796403600 | Jordan Lee | 2026-12-04T10:00 - 2026-12-04T11:00 PT
+T1-1796490000 | Alex Chen | 2026-12-05T10:00 - 2026-12-05T11:00 PT
+T2-1796490000 | Jordan Lee | 2026-12-05T10:00 - 2026-12-05T11:00 PT
+Slot ID: T1-1796317200
+Booked: db726f16-d567-4882-bf20-2df5953b58a0
+
+
+1 Search slots  2 Book  3 Student history/cancel  4 Tutor history/outcome  5 Update tutor  0 Exit
+Choose: Unknown choice
