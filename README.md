@@ -44,7 +44,7 @@ Collections: tutors, slots, appointments. Appointment documents preserve course,
 
 ## Evidence and submission links
 - Git repository URL: **https://github.com/manmeet-2508/Peer-Tutoring**
-- Technical demonstration URL: **L**
+- Technical demonstration URL: **https://youtu.be/fQ6J11J0ThE**
 - Verified local run (December 2, 2026): `RUN_MONGO_TESTS=true mvn clean test` — 10 tests, 0 failures, 0 errors, 0 skipped; BUILD SUCCESS. See `test-results.txt` for the supplied output.
 - Manual console evidence: search, successful booking, occupied-slot rejection, invalid appointment ID rejection, cancellation and rebooking. See `manual-test-results.txt`.
 - I completed manual testing for all five features, including tutor search, booking and cancellation, tutor profile updates and session outcomes. I also checked duplicate booking prevention, inactive tutor filtering, preservation of existing bookings, tutor reactivation, invalid status transitions and persistence after restarting the application. The saved console output and my summary of the additional checks are included in `manual-test-results.txt`. The SLF4J logging warning did not affect the test results.
